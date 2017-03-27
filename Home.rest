@@ -1,0 +1,17 @@
+``Linear System``
+=================
+
+By Quentin Vaucher [#qv]_, Axel Rieben [#ar]_ et Maël Pedretti [#mp]_
+
+Introduction
+------------
+
+This project is carried out as part of our digital algorithm courses.
+It consists in solving matrices in order to solve a linear equation system.
+
+
+
+
+[#qv] <quentin.vaucher@he-arc.ch>
+[#ar] <axel.rieben@he-arc.ch>
+[#mp] <mael.pedretti@he-arc.ch>
