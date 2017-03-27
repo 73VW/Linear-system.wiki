@@ -1,7 +1,7 @@
 ``Linear System``
 =================
 
-By Quentin Vaucher [#qv]_, Axel Rieben [#ar]_ et Maël Pedretti [#mp]_
+By Quentin Vaucher [#qv]_, Axel Rieben [#ar]_ and Maël Pedretti [#mp]_
 
 Introduction
 ------------
