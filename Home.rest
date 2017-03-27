@@ -12,6 +12,6 @@ It consists in solving matrices in order to solve a linear equation system.
 
 
 
-[#qv] <quentin.vaucher@he-arc.ch>
-[#ar] <axel.rieben@he-arc.ch>
-[#mp] <mael.pedretti@he-arc.ch>
+.. [#qv] <quentin.vaucher@he-arc.ch>
+.. [#ar] <axel.rieben@he-arc.ch>
+.. [#mp] <mael.pedretti@he-arc.ch>
